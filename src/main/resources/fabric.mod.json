@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "gtadeath",
+  "version": "1.0.0",
+  "name": "GtaDeath",
+  "description": "GTA San Andreas death camera and text",
+  "authors": [
+    "Player"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.GtaDeathMod"
+    ]
+  },
+  "mixins": [
+    "gtadeath.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
